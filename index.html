@@ -557,7 +557,7 @@
       <!-- Right/Bottom (~20% of screen): Compact Partner Chat (Expandable) -->
       <div id="chat-outer-wrap" class="flex-1 min-h-[110px] lg:col-span-2 lg:min-h-0 flex flex-col">
         <div id="chat-card" class="glass rounded-2xl p-2.5 flex flex-col flex-1 min-h-0 transition-all">
-          <div class="flex items-center justify-between pb-2 border-b border-slate-800 gap-1">
+          <div class="flex flex-wrap items-center justify-between pb-2 border-b border-slate-800 gap-1.5">
             <div class="min-w-0">
               <h3 class="text-sm font-bold text-white truncate">💬 Chat</h3>
               <p id="chat-status-text" class="text-[10px] text-emerald-400 truncate">Live &bull; Saved</p>
@@ -593,10 +593,10 @@
             <button type="button" class="quick-chat-btn shrink-0 px-2.5 py-1 rounded-full bg-slate-800 hover:bg-slate-700 text-[11px] text-slate-200">GG! 🏆</button>
           </div>
 
-          <form id="chat-form" class="flex gap-2 pt-2">
+          <form id="chat-form" class="flex gap-1.5 pt-2 min-w-0">
             <input id="chat-input" type="text" maxlength="160" placeholder="Message your partner..."
-              class="flex-1 px-3 py-2 rounded-xl bg-slate-900/90 border border-slate-700 text-white placeholder-slate-500 text-xs focus:outline-none focus:ring-2 focus:ring-indigo-500" />
-            <button type="submit" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-semibold text-xs transition">Send</button>
+              class="flex-1 min-w-0 px-2.5 py-2 rounded-xl bg-slate-900/90 border border-slate-700 text-white placeholder-slate-500 text-xs focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+            <button type="submit" class="shrink-0 px-3 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-semibold text-xs transition">Send</button>
           </form>
         </div>
       </div>
